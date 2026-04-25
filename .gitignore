@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+gmaps_exports/
+crm_prospek_bogor*.csv
+crm_prospek_bogor*.json
